@@ -1,0 +1,58 @@
+/* Style for the scatter plot modebar positioning - top right corner horizontally */
+.js-plotly-plot .plotly .modebar {
+    top: 2px !important;
+    right: 2px !important;
+    left: auto !important;
+    bottom: auto !important;
+    background: rgba(255, 255, 255, 0.8) !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+.js-plotly-plot .plotly .modebar-group {
+    display: flex !important;
+    flex-direction: row !important;
+}
+
+.js-plotly-plot .plotly .modebar-btn {
+    color: #666 !important;
+    background: transparent !important;
+    border: none !important;
+    padding: 3px !important;
+    margin: 0 1px !important;
+}
+
+.js-plotly-plot .plotly .modebar-btn:hover {
+    background: rgba(0, 0, 0, 0.05) !important;
+    color: #333 !important;
+}
+
+.js-plotly-plot .plotly .modebar-btn--active {
+    background: rgba(0, 0, 0, 0.1) !important;
+    color: #333 !important;
+}
+
+/* Center align table cells */
+#tweet-table .dash-cell {
+    text-align: center !important;
+}
+
+/* Table styling */
+#tweet-table {
+    width: 100%;
+    background-color: white;
+}
+
+/* Ensure proper spacing */
+#tweet-table-container {
+    padding: 20px;
+    background-color: white;
+}
+
+/* Body background */
+body {
+    background-color: white;
+    margin: 0;
+    padding: 0;
+}
+
